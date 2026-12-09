@@ -1,5 +1,6 @@
 import { Suspense } from "react";
 
+import BusinessAgentContact from "@/components/site/BusinessAgentContact";
 import ContactEnquiryForm from "@/components/site/ContactEnquiryForm";
 import ContactEnquiryFormFromSearchParams from "@/components/site/ContactEnquiryFormFromSearchParams";
 import SiteFooter from "@/components/site/SiteFooter";
@@ -40,6 +41,7 @@ export default function ContactPage() {
           <Suspense fallback={<ContactEnquiryForm />}>
             <ContactEnquiryFormFromSearchParams />
           </Suspense>
+          <BusinessAgentContact placement="contact" showContact={false} />
           <div className="mt-10 grid gap-6 border-t border-studio-border pt-8 md:grid-cols-2 md:gap-10">
             <p className="text-sm leading-relaxed text-studio-dim md:text-base">
               Prefer email? Contact{" "}
