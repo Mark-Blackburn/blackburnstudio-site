@@ -41,7 +41,9 @@ export default function ContactPage() {
           <Suspense fallback={<ContactEnquiryForm />}>
             <ContactEnquiryFormFromSearchParams />
           </Suspense>
-          <BusinessAgentContact placement="contact" showContact={false} />
+          <div className="max-w-4xl">
+            <BusinessAgentContact placement="contact" showContact={false} />
+          </div>
           <div className="mt-10 grid gap-6 border-t border-studio-border pt-8 md:grid-cols-2 md:gap-10">
             <p className="text-sm leading-relaxed text-studio-dim md:text-base">
               Prefer email? Contact{" "}
