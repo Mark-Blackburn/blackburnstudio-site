@@ -6,7 +6,7 @@ export default function BusinessAgentContact({ placement, tone = "light", showCo
   if (!businessAgentUrl) return null;
   return (
     <aside className="mt-10 rounded-2xl border border-studio-border bg-studio-surface px-6 py-7 text-left md:px-8 md:py-9">
-      <SectionEyebrow className={tone === "light" ? "text-[#765d34]" : undefined}>Explore your options</SectionEyebrow>
+      <SectionEyebrow className={tone === "light" ? "text-[#765d34]" : "text-studio-dim"}>Explore your options</SectionEyebrow>
       <h2 className="mt-3 text-2xl font-medium tracking-tight text-studio-text md:text-3xl">Not sure where to start?</h2>
       <p className="mt-4 max-w-[70ch] text-base leading-relaxed text-studio-muted">Whether you&apos;re looking to improve your digital presence, simplify your business processes or explore new technology, our AI assistant can help you identify practical next steps.</p>
       <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
