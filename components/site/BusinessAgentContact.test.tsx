@@ -8,6 +8,7 @@ vi.mock("@/lib/analytics", () => ({ sendPublicAnalyticsEvent: vi.fn() }));
 describe("BusinessAgentContact", () => {
   it("offers an external AI option while retaining direct contact", () => {
     render(<BusinessAgentContact placement="home" tone="dark" />);
+    expect(screen.getByText("Explore your options")).toHaveClass("text-studio-dim");
     const link = screen.getByRole("link", { name: /Chat with our AI assistant/ });
     expect(link).toHaveAttribute("href", "https://chatgpt.com/b/blackburn-studio");
     expect(link).toHaveAttribute("target", "_blank");
