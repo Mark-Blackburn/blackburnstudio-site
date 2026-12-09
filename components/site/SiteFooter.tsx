@@ -1,3 +1,4 @@
+import BusinessAgentLink from "@/components/site/BusinessAgentLink";
 import Link from "next/link";
 import { domainManagementUrl } from "@/lib/domainManagement";
 
@@ -48,6 +49,7 @@ export default function SiteFooter() {
           >
             Contact
           </Link>
+          <BusinessAgentLink placement="footer" className="transition-colors hover:text-studio-text focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-current" />
           {hasDomainManagement ? (
             <a
               href={domainManagementHref}
