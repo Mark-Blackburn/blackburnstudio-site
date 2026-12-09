@@ -24,6 +24,7 @@ export const INDEXABLE_ROUTES = [
   "/insights",
   "/insights/why-im-building-free-tools",
   "/insights/does-your-small-business-need-a-website",
+  "/insights/are-you-making-the-most-of-ai-in-your-business",
   "/work",
   "/work/portraits",
   "/work/families",

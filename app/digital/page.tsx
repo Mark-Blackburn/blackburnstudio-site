@@ -10,6 +10,7 @@ import {
   leadDigitalProject,
   secondaryDigitalProjects,
 } from "@/components/digital-work/data";
+import BusinessAgentContact from "@/components/site/BusinessAgentContact";
 import SiteFooter from "@/components/site/SiteFooter";
 import SiteHeader from "@/components/site/SiteHeader";
 import { SectionEyebrow, StudioButton } from "@/components/studio";
@@ -426,6 +427,7 @@ export default function DigitalPage() {
               </StudioButton>
             </div>
           </section>
+          <BusinessAgentContact placement="digital" />
         </div>
       </main>
 

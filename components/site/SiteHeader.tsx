@@ -31,6 +31,11 @@ const navItems: NavItem[] = [
     isActive: (pathname) => pathname === "/tools" || pathname.startsWith("/tools/"),
   },
   {
+    href: "/insights",
+    label: "Insights",
+    isActive: (pathname) => pathname === "/insights" || pathname.startsWith("/insights/"),
+  },
+  {
     href: "/about",
     label: "About",
     isActive: (pathname) => pathname === "/about",
@@ -58,7 +63,7 @@ export default function SiteHeader({ overlay = false }: SiteHeaderProps) {
             Blackburn Studio
           </Link>
 
-          <nav aria-label="Primary" className="hidden items-center gap-10 text-[0.95rem] md:flex">
+          <nav aria-label="Primary" className="hidden items-center gap-5 text-[0.95rem] md:flex lg:gap-10">
             {navItems.map((item) => {
               const active = item.isActive(pathname);
               return (

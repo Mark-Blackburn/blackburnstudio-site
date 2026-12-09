@@ -1,3 +1,4 @@
+import BusinessAgentLink from "@/components/site/BusinessAgentLink";
 import Link from "next/link";
 import { domainManagementUrl } from "@/lib/domainManagement";
 
@@ -8,8 +9,8 @@ export default function SiteFooter() {
   return (
     <footer className="mt-auto border-t border-studio-border">
       <div className="mx-auto flex w-full max-w-6xl flex-col gap-6 px-6 py-10 md:px-8">
-        <div className="flex flex-wrap items-center gap-x-7 gap-y-3 text-sm uppercase tracking-[0.16em] text-studio-dim">
-          <span className="tracking-[0.3em] text-studio-muted">
+        <div className="flex flex-wrap items-center gap-x-4 gap-y-3 text-sm uppercase tracking-[0.12em] lg:gap-x-5 text-studio-dim">
+          <span className="tracking-[0.2em] text-studio-muted">
             Blackburn Studio
           </span>
           <Link
@@ -37,6 +38,12 @@ export default function SiteFooter() {
             Tools
           </Link>
           <Link
+            href="/insights"
+            className="transition-colors hover:text-studio-text"
+          >
+            Insights
+          </Link>
+          <Link
             href="/about"
             className="transition-colors hover:text-studio-text"
           >
@@ -48,6 +55,7 @@ export default function SiteFooter() {
           >
             Contact
           </Link>
+          <BusinessAgentLink placement="footer" className="transition-colors hover:text-studio-text focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-current">AI assistant</BusinessAgentLink>
           {hasDomainManagement ? (
             <a
               href={domainManagementHref}

@@ -14,6 +14,14 @@ export const metadata = createPageMetadata({
 
 const articles = [
   {
+    title: "Are You Making the Most of AI in Your Business?",
+    summary: "AI offers practical opportunities for small businesses, from reducing administration to helping customers discover and engage with your business. But where should you start?",
+    href: "/insights/are-you-making-the-most-of-ai-in-your-business",
+    published: "9 December 2026",
+    readTime: "5 min read",
+    category: "AI & business improvement",
+  },
+  {
     title: "Does Your Small Business Really Need a Website?",
     summary:
       "Before spending on a website, look at your Google presence, reviews, referrals and how you handle the enquiries you already have.",
