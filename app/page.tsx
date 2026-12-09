@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 
+import BusinessAgentContact from "@/components/site/BusinessAgentContact";
 import SiteFooter from "@/components/site/SiteFooter";
 import SiteHeader from "@/components/site/SiteHeader";
 import { SectionEyebrow, StudioButton } from "@/components/studio";
@@ -249,6 +250,9 @@ export default function Home() {
         </div>
       </section>
 
+      <div className="mx-auto max-w-6xl px-6 pb-20 md:px-8">
+        <BusinessAgentContact placement="home" tone="dark" />
+      </div>
       <SiteFooter />
     </div>
   );
