@@ -29,10 +29,11 @@ jobs:
           cache: npm
       - run: npm ci
       - name: Test contact transport and form
-        run: npm run test:run -- lib/contact lib/client-galleries components/client-gallery components/gallery-admin components/site/ContactEnquiryForm.test.tsx components/site/ContactEnquiryFormFromSearchParams.test.tsx app/clients/client-gallery-route.test.tsx
+        run: npm run test:run -- lib/contact lib/client-galleries components/client-gallery components/gallery-admin components/site/BusinessAgentContact.test.tsx components/site/ContactEnquiryForm.test.tsx components/site/ContactEnquiryFormFromSearchParams.test.tsx app/clients/client-gallery-route.test.tsx
       - name: Build static website
         run: npm run build:static
         env:
+          NEXT_PUBLIC_BUSINESS_AGENT_ENABLED: ${{ vars.NEXT_PUBLIC_BUSINESS_AGENT_ENABLED }}
           NEXT_PUBLIC_GA_MEASUREMENT_ID: ${{ vars.NEXT_PUBLIC_GA_MEASUREMENT_ID }}
           NEXT_PUBLIC_IMAGE_BASE_URL: ${{ vars.NEXT_PUBLIC_IMAGE_BASE_URL }}
           NEXT_PUBLIC_DOMAIN_MANAGEMENT_URL: ${{ vars.NEXT_PUBLIC_DOMAIN_MANAGEMENT_URL }}
